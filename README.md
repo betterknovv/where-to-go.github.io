@@ -1,2 +1,20 @@
-# where-to-go.github.io
-사용자의 여행 취향을 기반으로 국내 여행지를 추천해주는 웹서비스입니다. 지역, 여행 분위기, 동행 유형을 선택하면 이에 맞는 여행지가 결과 페이지로 제공됩니다. 각 장소를 선택하면 맛집, 카페, 가볼 만한 곳, 교통정보까지 확인할 수 있도록 구성하였습니다. 단순한 장소 추천을 넘어 사용자 상황에 맞는 정보를 직관적으로 제공하는 데 중점을 두었으며, 현재 위치를 기반으로 한 교통정보 기능을 통해 실제 활용 가능한 서비스 형태로 구현하였습니다.
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/9fb73301-4a31-4bd4-80ac-3538116f95d7
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

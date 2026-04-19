@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>추천 결과 - 오늘 할 거 없으면 놀러갈까.. ><</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="result">
+    <div class="container">
+        <header class="result-header" style="margin-top: 5vh;">
+            <a href="index.html" class="back-link">
+                ← 다시 선택하기
+            </a>
+            <h2 id="search-info">여행 추천 결과</h2>
+            <div id="fallback-msg" class="hide" style="font-size: 0.85rem; font-weight: 700; color: #5c6bc0; background: #e8eaf6; padding: 10px 20px; border-radius: 20px; display: inline-block; border: 1px solid #c5cae9;">
+                메시지가 노출됩니다.
+            </div>
+        </header>
+
+        <main>
+            <div id="result-grid" class="res-grid">
+                <!-- Cards will be injected here -->
+            </div>
+
+            <div style="margin-top: 60px;">
+                <button onclick="location.href='index.html'" class="main-btn" style="background: rgba(255,255,255,0.6); color: #666; box-shadow: none; border: 1px solid #fff;">
+                    다시 추천받기
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        © 2026 오늘 할 거 없으면 놀러갈까.. ><
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

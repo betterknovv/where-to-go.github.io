@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상세 정보 - 오늘 할 거 없으면 놀러갈까.. ><</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="detail">
+    <div class="container">
+        <header class="detail-header" style="margin-top: 5vh;">
+            <a href="result.html" class="back-link" style="justify-content: center; margin-bottom: 20px;">
+                ← 결과 페이지로 돌아가기
+            </a>
+            <div id="dest-mood" class="mood-badge">#분위기</div>
+            <h2 id="dest-name" style="margin-bottom: 5px;">여행지 이름</h2>
+            <p class="subtitle" style="margin-bottom: 0;">에서 더 추천받아볼까요?</p>
+        </header>
+
+        <main>
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="restaurants">
+                    🍴 <span style="font-size: 0.7rem;">맛집 추천</span>
+                </button>
+                <button class="tab-btn" data-tab="cafes">
+                    ☕ <span style="font-size: 0.7rem;">카페 추천</span>
+                </button>
+                <button class="tab-btn" data-tab="spots">
+                    🧭 <span style="font-size: 0.7rem;">볼거리 추천</span>
+                </button>
+                <button class="tab-btn" data-tab="transport">
+                    🚅 <span style="font-size: 0.7rem;">가는 법 보기</span>
+                </button>
+            </div>
+
+            <!-- Item List -->
+            <div id="detail-content" class="detail-content">
+                <!-- Items injected here -->
+            </div>
+
+            <!-- Transport Panel -->
+            <div id="transport-content" class="transport-panel hide">
+                <div class="transport-header">
+                    <div>
+                        <div id="geo-status" style="font-size: 0.7rem; font-weight: 900; margin-bottom: 3px;">위치 확인 중...</div>
+                        <h4 style="font-weight: 900; font-size: 1.5rem;">가는 길 안내</h4>
+                    </div>
+                    <button id="find-way" class="main-btn" style="width: auto; padding: 12px 24px; font-size: 0.9rem;">
+                        길찾기 열기
+                    </button>
+                </div>
+
+                <div id="t-list" class="transport-info-grid">
+                    <!-- Transport cards here -->
+                </div>
+                
+                <p style="font-size: 10px; color: #999; margin-top: 20px;">
+                    ※ 본 정보는 참고용 예시입니다. 실제 교통 상황에 따라 달라질 수 있습니다.
+                </p>
+            </div>
+        </main>
+    </div>
+
+    <footer style="margin-top: 100px;">
+        © 2026 오늘 할 거 없으면 놀러갈까.. ><
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

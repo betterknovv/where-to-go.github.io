@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘 할 거 없으면 놀러갈까.. ><</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+    <div class="container overflow-hidden">
+        <div class="glass-panel" style="margin-top: 5vh; margin-bottom: 5vh;">
+            <header>
+                <h1>오늘 할 거 없으면 놀러갈까.. ><</h1>
+                <p class="subtitle">"오늘 기분에 맞는 여행지를 가볍게 추천받아보세요."</p>
+            </header>
+
+            <main>
+                <div class="selection-grid">
+                    <!-- Region -->
+                    <div class="selection-group" data-group="region">
+                        <label>📍 지역 선택</label>
+                        <div class="btn-grid">
+                            <button class="option-btn" data-value="서울">서울</button>
+                            <button class="option-btn" data-value="경기도">경기도</button>
+                            <button class="option-btn" data-value="강원">강원</button>
+                            <button class="option-btn" data-value="충청">충청</button>
+                            <button class="option-btn" data-value="전라">전라</button>
+                            <button class="option-btn" data-value="경상">경상</button>
+                        </div>
+                    </div>
+
+                    <!-- Mood -->
+                    <div class="selection-group" data-group="mood">
+                        <label>🧭 여행 분위기</label>
+                        <div class="btn-grid">
+                            <button class="option-btn" data-value="힐링">힐링</button>
+                            <button class="option-btn" data-value="핫플">핫플</button>
+                            <button class="option-btn" data-value="액티비티">액티비티</button>
+                            <button class="option-btn" data-value="유적지">유적지</button>
+                        </div>
+                    </div>
+
+                    <!-- Companion -->
+                    <div class="selection-group" data-group="companion">
+                        <label>👥 동행 유형</label>
+                        <div class="btn-grid">
+                            <button class="option-btn" data-value="혼자">혼자</button>
+                            <button class="option-btn" data-value="친구">친구</button>
+                            <button class="option-btn" data-value="연인">연인</button>
+                            <button class="option-btn" data-value="가족">가족</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="error-msg" class="error-msg hide">모든 항목을 선택한 뒤 추천받기를 눌러주세요.</div>
+                
+                <button id="recommend-btn" class="main-btn">
+                    추천받기 ✨
+                </button>
+            </main>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 오늘 할 거 없으면 놀러갈까.. ><
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
